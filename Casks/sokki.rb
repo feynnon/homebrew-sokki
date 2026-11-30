@@ -1,6 +1,6 @@
 cask "sokki" do
-  version "0.2.66"
-  sha256 "199e3699344fed200176fe61acd4395f98c3b78f479f7b87d98614b2b260bf9f"
+  version "0.2.67"
+  sha256 "2b196339e03a42db07103207a6a8446f7e69f2cab71010c89fc5058faa7e8892"
 
   url "https://github.com/feynnon/sokki/releases/download/v#{version}/Sokki-#{version}-arm64.zip"
   name "Sokki"
