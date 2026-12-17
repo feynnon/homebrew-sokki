@@ -1,9 +1,9 @@
 cask "sokki" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.164"
-  sha256 arm:   "b0c4ff305803f987609b958e147e724dfc831058eb54db129d94a0c3c867aa41",
-         intel: "2e3e79df35cc70c8ed0e6ba3e8d5b897c05ed61cd69e3d1989f1c38dbd425e46"
+  version "0.2.165"
+  sha256 arm:   "c9f59a5ca402237cde80acbabb98a551fa1a5bdec869538c9f72687b2e0e1e01",
+         intel: "bcb41a646839234c69b8918bb0e3d82b09fb208be29a8ac19af3249817afb91d"
 
   url "https://github.com/feynnon/sokki/releases/download/v#{version}/Sokki-#{version}-#{arch}.zip"
   name "Sokki"
